@@ -96,7 +96,7 @@ const teamMembers = [
         address: "高雄市苓雅區正言里中正一路284號9樓之1",
         websiteLabel: "官方網站",
         websiteUrl: "https://chenicpa.com",
-        services: "記帳、簽證、稅務規劃、工商登記設立變更）。",
+        services: "記帳、簽證、稅務規劃、工商登記設立變更。",
         honors: [
             { badge: "BNI榮譽", text: "BNI 富鼎分會100分會員。" },
             { badge: "行業榮譽", text: "第 18 屆高屏地區「傑出經理獎」。" }
