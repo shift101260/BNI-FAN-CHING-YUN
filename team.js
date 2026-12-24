@@ -33,7 +33,7 @@ const teamMembers = [
         photo: "partner2.jpg",
         phone: "0917261722",
         email: "2019jungle@gmail.com",
-        address: "高雄市大樹區中山路三巷485",
+        address: "高雄市大樹區中山路三巷485號",
         websiteLabel: "官方網站",
         websiteUrl: "https://new.cctmcoach.com.tw",
         services: "AI員工建置、企業數位系統、組織數位轉型、企業AI內訓、企業高階教練、人資輔導規劃、勞動法制度建立、精實生產流程改善、品質管理ISO導入、ESG報告書編寫。",
