@@ -149,8 +149,8 @@ const teamMembers = [
         phone: "0979654807",
         email: "joyceli@dbs.com",
         address: "台北市信義區松智路1號2樓",
-        websiteLabel: "https://www.dbs.com.tw/index-zh/default.page",
-        websiteUrl: "https://www.google.com",
+        websiteLabel: "官方網站",
+        websiteUrl: "https://www.dbs.com.tw/index-zh/default.page",
         services: "國內外擴廠資金鏈串接、海外資金匯回專業服務、客製化資金解決方案（外保內貸與全球匯款免手續費）。",
         honors: [
             { badge: "BNI榮譽", text: "來賓王｜一口氣邀約8位來賓。" },
