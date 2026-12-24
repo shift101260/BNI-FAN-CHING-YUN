@@ -255,7 +255,6 @@ function openPartnerModal(index) {
                     <span class="case-grid-title">${c.title}</span>
                 </div>
                 <div class="case-detail-row"><strong>服務項目：</strong>${c.problem}</div>
-                <div class="case-detail-win"><strong>服務項目：</strong>${c.win}</div>
             </div>
         `).join('');
     }
