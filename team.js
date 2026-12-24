@@ -15,8 +15,8 @@ const teamMembers = [
             { badge: "行業榮譽", text: "「專做」產險的業務沒幾個，能深耕 20 年的更是少之又少；憑藉二十年實戰理賠經驗，事故發生時條款判讀精準、理賠無疑慮。" }
         ],
         cases: [
-            { title: "華友聯｜營造綜合保險、工地人員團體保險"},
-             { title: "士林電機｜應收帳款保險"},
+            { title: "", problem: "華友聯", win: "營造綜合保險、工地人員團體保險。" },
+            { title: "", problem: "士林電機", win: "應收帳款保險" },
         ],
         referral: {
             general: "汽、機車險。",
@@ -254,8 +254,8 @@ function openPartnerModal(index) {
                     <span class="case-num-badge">${caseNumbers[idx] || '案例' + (idx + 1)}</span>
                     <span class="case-grid-title">${c.title}</span>
                 </div>
-                <div class="case-detail-row"><strong>問題：</strong>${c.problem}</div>
-                <div class="case-detail-win"><strong>戰績：</strong>${c.win}</div>
+                <div class="case-detail-row"><strong>案件名稱：</strong>${c.problem}</div>
+                <div class="case-detail-win"><strong>服務項目：</strong>${c.win}</div>
             </div>
         `).join('');
     }
